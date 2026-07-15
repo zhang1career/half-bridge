@@ -1,0 +1,199 @@
+version: 2
+entries:
+- kicad_key: Connector:Screw_Terminal_01x02::VIN
+  spice_kind: subckt
+  status: pending
+  metadata:
+    lib_id: Connector:Screw_Terminal_01x02
+    value: VIN
+  reference: J1
+- kicad_key: Device:R::10R
+  spice_kind: passive
+  status: ready
+  metadata:
+    lib_id: Device:R
+    value: 10R
+  reference: R9
+- kicad_key: Connector:Conn_01x04_Pin::CTRL
+  spice_kind: subckt
+  status: pending
+  metadata:
+    lib_id: Connector:Conn_01x04_Pin
+    value: CTRL
+  reference: J3
+- kicad_key: power:GND::GND
+  spice_kind: subckt
+  status: pending
+  metadata:
+    lib_id: power:GND
+    value: GND
+  reference: '#PWR047'
+- kicad_key: Device:C_Polarized_US::4.7u
+  spice_kind: subckt
+  status: pending
+  metadata:
+    lib_id: Device:C_Polarized_US
+    value: 4.7u
+  reference: C5
+- kicad_key: Device:C::1uF
+  spice_kind: passive
+  status: ready
+  metadata:
+    lib_id: Device:C
+    value: 1uF
+  reference: C2
+- kicad_key: basic_components:UCC27211::UCC27211
+  spice_kind: subckt
+  status: ready
+  metadata:
+    lib_id: basic_components:UCC27211
+    value: UCC27211
+  reference: U1
+  sim_library: subckt/ucc27211.lib
+  sim_name: UCC27211
+- kicad_key: Diode:SS34::SS34
+  spice_kind: subckt
+  status: ready
+  metadata:
+    lib_id: Diode:SS34
+    value: SS34
+  reference: D1
+  sim_library: subckt/ss34.lib
+  sim_name: SS34
+- kicad_key: dk_Transistors-FETs-MOSFETs-Single:BSS138::BSS138
+  spice_kind: subckt
+  status: ready
+  metadata:
+    lib_id: dk_Transistors-FETs-MOSFETs-Single:BSS138
+    value: BSS138
+  reference: Q5
+  sim_library: subckt/BSS138.lib
+  sim_name: BSS138
+- kicad_key: Transistor_FET:IRLZ44N::AOD4184
+  spice_kind: subckt
+  status: ready
+  metadata:
+    lib_id: Transistor_FET:IRLZ44N
+    value: AOD4184
+  reference: Q1
+  sim_library: subckt/aod4184.lib
+  sim_name: AOD4184
+- kicad_key: power:+3V3::VIN
+  spice_kind: subckt
+  status: pending
+  metadata:
+    lib_id: power:+3V3
+    value: VIN
+  reference: '#PWR024'
+- kicad_key: Connector:Screw_Terminal_01x02::VOUT
+  spice_kind: subckt
+  status: pending
+  metadata:
+    lib_id: Connector:Screw_Terminal_01x02
+    value: VOUT
+  reference: J2
+- kicad_key: Device:R::10m
+  spice_kind: passive
+  status: ready
+  metadata:
+    lib_id: Device:R
+    value: 10m
+  reference: R0
+- kicad_key: power:GND::I_SENSE
+  spice_kind: subckt
+  status: pending
+  metadata:
+    lib_id: power:GND
+    value: I_SENSE
+  reference: '#PWR049'
+- kicad_key: Device:C::0.1uF
+  spice_kind: passive
+  status: ready
+  metadata:
+    lib_id: Device:C
+    value: 0.1uF
+  reference: C3
+- kicad_key: Device:R::10k
+  spice_kind: passive
+  status: ready
+  metadata:
+    lib_id: Device:R
+    value: 10k
+  reference: R6
+- kicad_key: Device:R::1k
+  spice_kind: passive
+  status: ready
+  metadata:
+    lib_id: Device:R
+    value: 1k
+  reference: R_EXP_L1
+- kicad_key: Device:C_Polarized_US::100u
+  spice_kind: subckt
+  status: pending
+  metadata:
+    lib_id: Device:C_Polarized_US
+    value: 100u
+  reference: C6
+- kicad_key: Device:R::100R
+  spice_kind: passive
+  status: ready
+  metadata:
+    lib_id: Device:R
+    value: 100R
+  reference: R5
+- kicad_key: power:+3V3::VOUT
+  spice_kind: subckt
+  status: pending
+  metadata:
+    lib_id: power:+3V3
+    value: VOUT
+  reference: '#PWR026'
+- kicad_key: Device:R::330R
+  spice_kind: passive
+  status: ready
+  metadata:
+    lib_id: Device:R
+    value: 330R
+  reference: R_EXP_G2
+- kicad_key: Device:C::0.047uF
+  spice_kind: passive
+  status: ready
+  metadata:
+    lib_id: Device:C
+    value: 0.047uF
+  reference: C8
+- kicad_key: Connector:Conn_01x03_Pin::CTRL
+  spice_kind: subckt
+  status: pending
+  metadata:
+    lib_id: Connector:Conn_01x03_Pin
+    value: CTRL
+  reference: J3
+- kicad_key: Diode:1N4148::1N4148
+  spice_kind: subckt
+  status: pending
+  metadata:
+    lib_id: Diode:1N4148
+    value: 1N4148
+  reference: D1
+- kicad_key: Connector:Conn_01x02_Pin::V-BOOST
+  spice_kind: subckt
+  status: pending
+  metadata:
+    lib_id: Connector:Conn_01x02_Pin
+    value: V-BOOST
+  reference: J4
+- kicad_key: Diode:1N4148::1N4001
+  spice_kind: subckt
+  status: ready
+  metadata:
+    lib_id: Diode:1N4148
+    value: 1N4001
+  reference: D1
+  sim_library: subckt/1N4001.lib
+  sim_name: 1N4001
+  spec:
+    limits:
+      vr_max: 50.0
+      if_avg: 1.0
+    limits_mpn: 1N4001
